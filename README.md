@@ -104,20 +104,56 @@ actionable solutions.
 
 ## Investigation Unit
 
-> Every business problem has a story.
-> Every dataset holds evidence.
+> DIGITAL DETECTIVE — Connecting evidence, insights and strategic decisions.
 
-### Business Case Study Framework
+### Case File 001 — Insurance Claims Automation
 
-- Identify the business problem
-- Investigate the root cause
-- Analyze available evidence
-- Develop strategic solutions
-- Evaluate business impact
+| Investigation Area | Analysis |
+| :--- | :--- |
+| Project | ClaimVision AI |
+| Business Challenge | Manual vehicle damage assessment |
+| Key Risk | Incorrect damage classification |
+| Evidence | Model validation accuracy of 88.99% |
+| Recommended Strategy | AI-assisted inspection with human verification |
+| Expected Value | More efficient and consistent claim assessment |
 
-**CASE FILES — Under Development**
+[Explore Case File](https://github.com/khushbuTripathi-1706/ClaimVisionAI)
+
+### Case File 002 — Industrial Quality Assurance
+
+| Investigation Area | Analysis |
+| :--- | :--- |
+| Project | InspectAI |
+| Business Challenge | Manufacturing defect identification |
+| Key Risk | Defective products passing inspection |
+| Evidence | Defect recall of 88.70% |
+| Recommended Strategy | Prioritize defect recall and review uncertain predictions |
+| Expected Value | Improved quality assurance decisions |
+
+[Explore Case File](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection)
+
+### Investigation Framework
+
+```mermaid
+flowchart TD
+    A[Identify Business Problem] --> B[Collect Evidence]
+    B --> C[Analyze Risks]
+    C --> D[Develop Strategy]
+    D --> E[Plan Implementation]
+    E --> F[Evaluate Impact]
+```
+
+**Core Analytical Focus**
+
+- Root Cause Analysis
+- Business Risk Assessment
+- Process Optimization
+- Evidence-Based Decision Making
+- Strategic Recommendations
+- Performance Evaluation
 
 ---
+
 
 ## Blueprint Studio
 
