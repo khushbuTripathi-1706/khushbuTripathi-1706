@@ -20,8 +20,6 @@
 ---
 
 
-
-
 ## K-VERSE | Explore the Digital Enterprise
 
 [![Executive Command Center](./assets/navigation/command-center.gif)](#command-center)
@@ -194,20 +192,15 @@ actionable solutions.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github)](https://github.com/khushbuTripathi-1706)
+### Let's Connect, Collaborate & Create Impact
+
+Open to conversations around project management,
+business analytics, strategy and innovation.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_Projects-101827?style=for-the-badge&logo=github)](https://github.com/khushbuTripathi-1706)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Discover_My_Work-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/khushbuTripathi-1706/Portfolio)
 
 </div>
 
 ---
-
-<div align="center">
-
-### THE K-VERSE PHILOSOPHY
-
-*Think strategically. Lead purposefully. Deliver meaningfully.*
-
-**SYSTEM ONLINE | EVOLUTION IN PROGRESS**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:172554,100:080D19&height=120&section=footer"/>
-
-</div>
