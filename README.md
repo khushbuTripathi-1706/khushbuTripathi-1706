@@ -1,12 +1,9 @@
 
-
 <div align="center">
 
 <img width="100%" src="./assets/banners/k-verse-city.svg" alt="K-VERSE Digital Enterprise"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Initializing+K-VERSE...;Establishing+Command+Center...;Loading+Strategic+Intelligence...;Welcome+to+My+Digital+Enterprise" alt="System startup"/>
-
-
 
 # KHUSHBU TRIPATHI
 
@@ -40,14 +37,11 @@
 
 ---
 
-
 ## 🖥️ Command Center
 
 <div align="center">
   <img width="100%" src="./assets/divisions/command-center.svg" alt="Khushbu Tripathi Executive Command Center"/>
 </div>
-
-
 
 I am passionate about connecting business objectives,
 technology and strategic execution to solve meaningful
@@ -61,21 +55,66 @@ actionable solutions.
 
 ## 🧠 Intelligence Lab
 
-> Where data becomes intelligence and intelligence
-> becomes strategy.
+> Where data becomes intelligence and intelligence becomes strategy.
 
-| Project | Focus |
-| :--- | :--- |
-| [InspectAI](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection) | Industrial Quality Management |
-| [Titanic Analysis](https://github.com/khushbuTripathi-1706/titanicnm-) | Predictive Analytics |
+### Flagship Innovations
 
-**Research interests**
+| Project | Business Application | Technology |
+| :--- | :--- | :--- |
+| [ClaimVision AI](https://github.com/khushbuTripathi-1706/ClaimVisionAI) | Insurance Claims & Vehicle Damage Assessment | CNN, EfficientNet |
+| [InspectAI](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection) | Industrial Quality Management | CNN, TensorFlow, Grad-CAM |
+| [Titanic Analysis](https://github.com/khushbuTripathi-1706/titanicnm-) | Predictive Analytics | Machine Learning |
+
+### 01 // ClaimVision AI
+
+**AI-Powered Vehicle Damage Assessment**
+
+An intelligent vehicle damage classification system
+designed to support insurance claim assessment.
+
+**Business Objectives**
+
+- Reduce manual vehicle inspection efforts.
+- Support faster insurance claim assessment.
+- Improve consistency in damage classification.
+- Enable data-driven insurance decisions.
+
+**Model Performance**
+
+![Accuracy](https://img.shields.io/badge/Validation_Accuracy-88.99%25-34D399?style=for-the-badge)
+![Improvement](https://img.shields.io/badge/Fine_Tuning-44.55_pp-38BDF8?style=for-the-badge)
+
+[Explore ClaimVision AI →](https://github.com/khushbuTripathi-1706/ClaimVisionAI)
+
+### 02 // InspectAI
+
+**Intelligent Industrial Quality Management**
+
+A deep learning solution designed to identify
+manufacturing defects and support quality control.
+
+**Business Objectives**
+
+- Automate product defect detection.
+- Support manufacturing quality assurance.
+- Reduce inspection inefficiencies.
+- Improve model explainability using Grad-CAM.
+
+**Model Performance**
+
+![F1](https://img.shields.io/badge/Macro_F1-91.75%25-34D399?style=for-the-badge)
+![Recall](https://img.shields.io/badge/Defect_Recall-88.70%25-38BDF8?style=for-the-badge)
+
+[Explore InspectAI →](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection)
+
+### Research & Innovation Focus
 
 - Business Intelligence
 - Artificial Intelligence
 - Predictive Analytics
 - Data Visualization
-- Business Optimization
+- Business Process Optimization
+- Intelligent Automation
 
 ---
 
@@ -124,35 +163,15 @@ flowchart LR
 
 > Transforming ideas into meaningful outcomes.
 
-### Featured Projects
+### Project Portfolio
 
-- [HPCN Maharashtra](https://github.com/khushbuTripathi-1706/HPCN-Maharashtra)
-- [InspectAI — Industrial Defect Detection](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection)
-- [Professional Portfolio](https://github.com/khushbuTripathi-1706/Portfolio)
-
-
-| Project | Business Application | Technology |
-| :--- | :--- | :--- |
-| **ClaimVision AI** | Insurance Claims & Vehicle Damage Assessment | CNN, EfficientNet |
-| [InspectAI](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection) | Industrial Quality Management | CNN, TensorFlow, Grad-CAM |
-| [Titanic Analysis](https://github.com/khushbuTripathi-1706/titanicnm-) | Predictive Analytics | Machine Learning |
-
-
-### Flagship Innovation — ClaimVision AI
-
-An AI-powered vehicle damage assessment system designed
-to support insurance claim processing through automated
-damage classification.
-
-**Business Objectives**
-- Reduce manual vehicle inspection efforts.
-- Support faster insurance claim assessment.
-- Improve consistency in damage classification.
-- Enable data-driven insurance decisions.
-
-**Model Performance**
-- Validation Accuracy: 88.99%
-- Fine-tuning Improvement: 44.55 percentage points.
+| Project | Business Domain |
+| :--- | :--- |
+| [HPCN Maharashtra](https://github.com/khushbuTripathi-1706/HPCN-Maharashtra) | Healthcare & Sustainability |
+| [ClaimVision AI](https://github.com/khushbuTripathi-1706/ClaimVisionAI) | Insurance Intelligence |
+| [InspectAI](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection) | Manufacturing & Quality Management |
+| [Titanic Analysis](https://github.com/khushbuTripathi-1706/titanicnm-) | Predictive Analytics |
+| [Professional Portfolio](https://github.com/khushbuTripathi-1706/Portfolio) | Professional Development |
 
 ---
 
