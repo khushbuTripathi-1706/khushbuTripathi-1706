@@ -173,6 +173,14 @@ actionable solutions.
 
 ---
 
+## Contribution Metropolis
+
+> Visualizing my GitHub journey through a growing digital skyline.
+
+![3D Contribution Metropolis](./assets/divisions/contribution-city.gif)
+
+---
+
 
 ## Operational Toolkit
 
