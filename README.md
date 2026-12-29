@@ -158,21 +158,21 @@ actionable solutions.
 ---
 
 
+
 ## Delivery District
 
-> Transforming ideas into meaningful outcomes.
+> Project portfolio — transforming ideas into solutions.
 
-### Project Portfolio
-
-| Project | Business Domain |
+| Project | Professional Focus |
 | :--- | :--- |
-| [HPCN Maharashtra](https://github.com/khushbuTripathi-1706/HPCN-Maharashtra) | Healthcare & Sustainability |
-| [ClaimVision AI](https://github.com/khushbuTripathi-1706/ClaimVisionAI) | Insurance Intelligence |
-| [InspectAI](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection) | Manufacturing & Quality Management |
+| [ClaimVision AI](https://github.com/khushbuTripathi-1706/ClaimVisionAI) | Insurance Analytics & Intelligent Automation |
+| [InspectAI](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection) | Quality Management & AI |
+| [HPCN Maharashtra](https://github.com/khushbuTripathi-1706/HPCN-Maharashtra) | Project Development |
 | [Titanic Analysis](https://github.com/khushbuTripathi-1706/titanicnm-) | Predictive Analytics |
-| [Professional Portfolio](https://github.com/khushbuTripathi-1706/Portfolio) | Professional Development |
+| [Professional Portfolio](https://github.com/khushbuTripathi-1706/Portfolio) | Professional Portfolio |
 
 ---
+
 
 ## Operational Toolkit
 
