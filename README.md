@@ -40,27 +40,14 @@
 
 ---
 
+
 ## 🖥️ Command Center
 
-```yaml
-IDENTITY:
-  Name: Khushbu Tripathi
-  Professional Focus: Project Management
-  Domain: Business Analytics
-  Mission: Turning vision into value
+<div align="center">
+  <img width="100%" src="./assets/divisions/command-center.svg" alt="Khushbu Tripathi Executive Command Center"/>
+</div>
 
-CORE INTERESTS:
-  - Strategic Planning
-  - Project Execution
-  - Business Intelligence
-  - Data-Driven Decision Making
-  - Technology and Innovation
 
-SYSTEM STATUS:
-  Learning: Active
-  Innovation: Continuous
-  Growth: In Progress
-```
 
 I am passionate about connecting business objectives,
 technology and strategic execution to solve meaningful
