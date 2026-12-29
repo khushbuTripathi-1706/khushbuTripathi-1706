@@ -1,11 +1,12 @@
 
+
 <div align="center">
 
-
 <img width="100%" src="./assets/banners/k-verse-city.svg" alt="K-VERSE Digital Enterprise"/>
-&color=0:080D19,50:172554,100:38BDF8&height=220&section=header&text=K-VERSE&fontSize=75&fontColor=FFFFFF&animation=fadeIn&desc=THE%20DIGITAL%20ENTERPRISE&descSize=18&descAlignY=75"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Initializing+K-VERSE...;Establishing+Command+Center...;Loading+Strategic+Intelligence...;Welcome+to+My+Digital+Enterprise" alt="System startup"/>
+
+
 
 # KHUSHBU TRIPATHI
 
