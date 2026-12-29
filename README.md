@@ -157,17 +157,32 @@ actionable solutions.
 
 
 
+
 ## Delivery District
 
-> Project portfolio — transforming ideas into solutions.
+> Transforming ideas into meaningful solutions.
 
-| Project | Professional Focus |
-| :--- | :--- |
-| [ClaimVision AI](https://github.com/khushbuTripathi-1706/ClaimVisionAI) | Insurance Analytics & Intelligent Automation |
-| [InspectAI](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection) | Quality Management & AI |
-| [HPCN Maharashtra](https://github.com/khushbuTripathi-1706/HPCN-Maharashtra) | Project Development |
-| [Titanic Analysis](https://github.com/khushbuTripathi-1706/titanicnm-) | Predictive Analytics |
-| [Professional Portfolio](https://github.com/khushbuTripathi-1706/Portfolio) | Professional Portfolio |
+<div align="center">
+
+<a href="https://github.com/khushbuTripathi-1706/ClaimVisionAI">
+<img width="48%" src="./assets/divisions/delivery-claimvision.png" alt="ClaimVision AI"/>
+</a>
+<a href="https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection">
+<img width="48%" src="./assets/divisions/delivery-inspectai.png" alt="InspectAI"/>
+</a>
+
+<a href="https://github.com/khushbuTripathi-1706/HPCN-Maharashtra">
+<img width="48%" src="./assets/divisions/delivery-hpcn.png" alt="HPCN Maharashtra"/>
+</a>
+<a href="https://github.com/khushbuTripathi-1706/titanicnm-">
+<img width="48%" src="./assets/divisions/delivery-titanic.png" alt="Titanic Analysis"/>
+</a>
+
+<a href="https://github.com/khushbuTripathi-1706/Portfolio">
+<img width="48%" src="./assets/divisions/delivery-portfolio.png" alt="Professional Portfolio"/>
+</a>
+
+</div>
 
 ---
 ### Project Management Documentation Hub
