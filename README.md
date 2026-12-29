@@ -190,6 +190,25 @@ actionable solutions.
   </a>
 </p>
 
+## Project Management & Governance
+
+This project incorporates technical development alongside
+a structured project management planning framework.
+
+| Lifecycle Phase | Documentation |
+|---|---|
+| Initiation | [Project Charter](./docs/project-charter.md) |
+| Planning | [Work Breakdown Structure](./docs/work-breakdown-structure.md) |
+| Scheduling | [Project Schedule & Gantt Chart](./docs/project-schedule.md) |
+| Risk Management | [Risk Register](./docs/risk-register.md) |
+| Governance | [Stakeholder Management & RACI](./docs/stakeholder-management.md) |
+| Monitoring | [Performance Dashboard](./docs/performance-dashboard.md) |
+| Closure | [Project Closure & Lessons Learned](./docs/project-closure.md) |
+
+[Explore Complete Project Documentation](./docs/)
+
+[Explore K-VERSE — Khushbu Tripathi's Professional Profile](https://github.com/khushbuTripathi-1706)
+
 
 
 ## Contribution Metropolis
