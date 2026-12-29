@@ -184,14 +184,11 @@ actionable solutions.
 
 ## Operational Toolkit
 
-<div align="center">
+<p align="center">
+  <img width="100%" src="./assets/divisions/operational-toolkit.gif" alt="K-VERSE Operational Toolkit"/>
+</p>
 
-![Management](https://img.shields.io/badge/Project_Management-2563EB?style=for-the-badge)
-![Analytics](https://img.shields.io/badge/Business_Analytics-A78BFA?style=for-the-badge)
-![Strategy](https://img.shields.io/badge/Strategic_Planning-38BDF8?style=for-the-badge)
-![Innovation](https://img.shields.io/badge/Innovation-34D399?style=for-the-badge)
-
-</div>
+---
 
 ---
 
