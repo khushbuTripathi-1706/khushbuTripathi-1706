@@ -20,43 +20,26 @@
 ---
 
 
-## 🌐 K-VERSE | DIGITAL CITY NAVIGATION
 
-<div align="center">
+## K-VERSE | Explore the Digital Enterprise
 
-<img width="100%" src="./assets/navigation/city-map.svg" alt="K-VERSE Digital City Directory"/>
+<p align="center">
+  <a href="#-command-center"><img width="31%" src="./assets/navigation/command-center.gif" alt="Command Center"/></a>
+  <a href="#-intelligence-lab"><img width="31%" src="./assets/navigation/intelligence-lab.gif" alt="Intelligence Lab"/></a>
+  <a href="#-investigation-unit"><img width="31%" src="./assets/navigation/digital-detective.gif" alt="Digital Detective"/></a>
+</p>
 
-### SELECT YOUR DESTINATION
+<p align="center">
+  <a href="#-blueprint-studio"><img width="31%" src="./assets/navigation/architect-blueprint.gif" alt="Architect's Blueprint"/></a>
+  <a href="#-delivery-district"><img width="31%" src="./assets/navigation/digital-metropolis.gif" alt="Digital Metropolis"/></a>
+</p>
 
-<a href="#-command-center">
-  <img src="https://img.shields.io/badge/01-COMMAND_CENTER-38BDF8?style=for-the-badge&logo=target&logoColor=white"/>
-</a>
-<a href="#-intelligence-lab">
-  <img src="https://img.shields.io/badge/02-INTELLIGENCE_LAB-A78BFA?style=for-the-badge&logo=databricks&logoColor=white"/>
-</a>
-
-<br/>
-
-<a href="#-investigation-unit">
-  <img src="https://img.shields.io/badge/03-INVESTIGATION_UNIT-FB923C?style=for-the-badge"/>
-</a>
-<a href="#-blueprint-studio">
-  <img src="https://img.shields.io/badge/04-BLUEPRINT_STUDIO-2563EB?style=for-the-badge"/>
-</a>
-
-<br/>
-
-<a href="#-delivery-district">
-  <img src="https://img.shields.io/badge/05-DELIVERY_DISTRICT-34D399?style=for-the-badge"/>
-</a>
-
-<br/><br/>
-
-<sub>FIVE DISTRICTS · ONE VISION · INFINITE POSSIBILITIES</sub>
-
-</div>
+<p align="center">
+  <strong>Five Dimensions. One Vision.</strong>
+</p>
 
 ---
+
 
 
 
