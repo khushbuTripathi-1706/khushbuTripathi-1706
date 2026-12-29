@@ -21,29 +21,23 @@
 
 
 
+
 ## K-VERSE | Explore the Digital Enterprise
 
-<p align="center">
-  <a href="#-command-center"><img width="31%" src="./assets/navigation/command-center.gif" alt="Command Center"/></a>
-  <a href="#-intelligence-lab"><img width="31%" src="./assets/navigation/intelligence-lab.gif" alt="Intelligence Lab"/></a>
-  <a href="#-investigation-unit"><img width="31%" src="./assets/navigation/digital-detective.gif" alt="Digital Detective"/></a>
-</p>
+[![Executive Command Center](./assets/navigation/command-center.gif)](#command-center)
 
-<p align="center">
-  <a href="#-blueprint-studio"><img width="31%" src="./assets/navigation/architect-blueprint.gif" alt="Architect's Blueprint"/></a>
-  <a href="#-delivery-district"><img width="31%" src="./assets/navigation/digital-metropolis.gif" alt="Digital Metropolis"/></a>
-</p>
+[![Intelligence Lab](./assets/navigation/intelligence-lab.gif)](#intelligence-lab)
 
-<p align="center">
-  <strong>Five Dimensions. One Vision.</strong>
-</p>
+[![Digital Detective](./assets/navigation/digital-detective.gif)](#investigation-unit)
+
+[![Architect's Blueprint](./assets/navigation/architect-blueprint.gif)](#blueprint-studio)
+
+[![Digital Metropolis](./assets/navigation/digital-metropolis.gif)](#delivery-district)
 
 ---
 
 
-
-
-## 🖥️ Command Center
+##  Command Center
 
 <div align="center">
   <img width="100%" src="./assets/divisions/command-center.svg" alt="Khushbu Tripathi Executive Command Center"/>
@@ -59,7 +53,7 @@ actionable solutions.
 
 ---
 
-## 🧠 Intelligence Lab
+##  Intelligence Lab
 
 > Where data becomes intelligence and intelligence becomes strategy.
 
@@ -141,7 +135,7 @@ manufacturing defects and support quality control.
 
 ---
 
-## 📐 Blueprint Studio
+##  Blueprint Studio
 
 > Great execution begins with a clear blueprint.
 
@@ -165,7 +159,7 @@ flowchart LR
 
 ---
 
-## 🏙️ Delivery District
+##  Delivery District
 
 > Transforming ideas into meaningful outcomes.
 
