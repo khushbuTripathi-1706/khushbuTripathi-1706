@@ -184,11 +184,9 @@ actionable solutions.
 
 ## Operational Toolkit
 
-<p align="center">
-  <img width="100%" src="./assets/divisions/operational-toolkit.gif" alt="K-VERSE Operational Toolkit"/>
-</p>
-
----
+<div align="center">
+  <img width="100%" src="./assets/divisions/operational-toolkit.gif" alt="Operational Toolkit"/>
+</div>
 
 ---
 
