@@ -37,7 +37,7 @@
 ---
 
 
-##  Command Center
+## Command Center
 
 <div align="center">
   <img width="100%" src="./assets/divisions/command-center.svg" alt="Khushbu Tripathi Executive Command Center"/>
@@ -53,72 +53,56 @@ actionable solutions.
 
 ---
 
-##  Intelligence Lab
 
-> Where data becomes intelligence and intelligence becomes strategy.
+## Intelligence Lab
 
-### Flagship Innovations
+> Where analytics and artificial intelligence meet business strategy.
 
-| Project | Business Application | Technology |
-| :--- | :--- | :--- |
-| [ClaimVision AI](https://github.com/khushbuTripathi-1706/ClaimVisionAI) | Insurance Claims & Vehicle Damage Assessment | CNN, EfficientNet |
-| [InspectAI](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection) | Industrial Quality Management | CNN, TensorFlow, Grad-CAM |
-| [Titanic Analysis](https://github.com/khushbuTripathi-1706/titanicnm-) | Predictive Analytics | Machine Learning |
+[![ClaimVision AI](./assets/divisions/claimvision-ai.png)](https://github.com/khushbuTripathi-1706/ClaimVisionAI)
 
-### 01 // ClaimVision AI
+**Business Problem:** Manual vehicle damage assessment can slow insurance claim processing.
 
-**AI-Powered Vehicle Damage Assessment**
+**Solution:** CNN-based vehicle damage classification using EfficientNet to support consistent inspection decisions.
 
-An intelligent vehicle damage classification system
-designed to support insurance claim assessment.
+**Business Value:** Potential to reduce manual inspection efforts and streamline insurance claim assessment.
 
-**Business Objectives**
-
-- Reduce manual vehicle inspection efforts.
-- Support faster insurance claim assessment.
-- Improve consistency in damage classification.
-- Enable data-driven insurance decisions.
-
-**Model Performance**
-
-![Accuracy](https://img.shields.io/badge/Validation_Accuracy-88.99%25-34D399?style=for-the-badge)
-![Improvement](https://img.shields.io/badge/Fine_Tuning-44.55_pp-38BDF8?style=for-the-badge)
+**Model Performance:**
+- Validation Accuracy: 88.99%
+- Fine-tuning Improvement: 44.55 percentage points.
 
 [Explore ClaimVision AI →](https://github.com/khushbuTripathi-1706/ClaimVisionAI)
 
-### 02 // InspectAI
+---
 
-**Intelligent Industrial Quality Management**
+[![InspectAI](./assets/divisions/inspectai.png)](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection)
 
-A deep learning solution designed to identify
-manufacturing defects and support quality control.
+**Business Problem:** Manual quality inspections can miss manufacturing defects or reject acceptable products.
 
-**Business Objectives**
+**Solution:** Deep learning-based industrial defect detection to support manufacturing quality control.
 
-- Automate product defect detection.
-- Support manufacturing quality assurance.
-- Reduce inspection inefficiencies.
-- Improve model explainability using Grad-CAM.
+**Business Value:** Potential to reduce inspection inefficiencies and support quality assurance decisions.
 
-**Model Performance**
-
-![F1](https://img.shields.io/badge/Macro_F1-91.75%25-34D399?style=for-the-badge)
-![Recall](https://img.shields.io/badge/Defect_Recall-88.70%25-38BDF8?style=for-the-badge)
+**Model Performance:**
+- Macro F1 Score: 91.75%
+- Defect Recall: 88.70%
 
 [Explore InspectAI →](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection)
+
+### Additional Analytics Project
+
+- [Titanic Analysis](https://github.com/khushbuTripathi-1706/titanicnm-) — Predictive Analytics and Machine Learning.
 
 ### Research & Innovation Focus
 
 - Business Intelligence
-- Artificial Intelligence
 - Predictive Analytics
-- Data Visualization
+- Artificial Intelligence
 - Business Process Optimization
-- Intelligent Automation
+- Data-Driven Decision Making
 
 ---
 
-## 🔍 Investigation Unit
+## Investigation Unit
 
 > Every business problem has a story.
 > Every dataset holds evidence.
@@ -135,7 +119,7 @@ manufacturing defects and support quality control.
 
 ---
 
-##  Blueprint Studio
+## Blueprint Studio
 
 > Great execution begins with a clear blueprint.
 
@@ -159,7 +143,7 @@ flowchart LR
 
 ---
 
-##  Delivery District
+## Delivery District
 
 > Transforming ideas into meaningful outcomes.
 
@@ -175,7 +159,7 @@ flowchart LR
 
 ---
 
-## ⚙️ Operational Toolkit
+## Operational Toolkit
 
 <div align="center">
 
@@ -188,7 +172,7 @@ flowchart LR
 
 ---
 
-## 📡 Communication Gateway
+## Communication Gateway
 
 <div align="center">
 
