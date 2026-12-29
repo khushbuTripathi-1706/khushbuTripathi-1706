@@ -134,14 +134,7 @@ actionable solutions.
 
 ### Investigation Framework
 
-```mermaid
-flowchart TD
-    A[Identify Business Problem] --> B[Collect Evidence]
-    B --> C[Analyze Risks]
-    C --> D[Develop Strategy]
-    D --> E[Plan Implementation]
-    E --> F[Evaluate Impact]
-```
+![Investigation Framework](./assets/divisions/investigation-framework-motion.gif)
 
 **Core Analytical Focus**
 
@@ -155,29 +148,15 @@ flowchart TD
 ---
 
 
+
 ## Blueprint Studio
 
 > Great execution begins with a clear blueprint.
 
-```mermaid
-flowchart LR
-    A[Vision] --> B[Planning]
-    B --> C[Execution]
-    C --> D[Monitoring]
-    D --> E[Delivery]
-    E --> F[Evaluation]
-```
-
-### Project Management Focus Areas
-
-| Planning | Execution | Monitoring |
-| :--- | :--- | :--- |
-| Project Charter | Team Coordination | KPI Tracking |
-| Scope Definition | Task Management | Risk Analysis |
-| WBS | Resource Planning | Quality Control |
-| Gantt Charts | Stakeholder Communication | Reporting |
+![Project Management Blueprint](./assets/divisions/blueprint-studio-motion.gif)
 
 ---
+
 
 ## Delivery District
 
