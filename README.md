@@ -194,12 +194,14 @@ actionable solutions.
 
 ### Let's Connect, Collaborate & Create Impact
 
-Open to conversations around project management,
-business analytics, strategy and innovation.
+Open to professional conversations around project management,
+business analytics, strategic planning and innovation.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_Projects-101827?style=for-the-badge&logo=github)](https://github.com/khushbuTripathi-1706)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khushbu-tripathi)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Discover_My_Work-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/khushbuTripathi-1706/Portfolio)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_Projects-181717?style=for-the-badge&logo=github)](https://github.com/khushbuTripathi-1706)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Discover_My_Work-2563EB?style=for-the-badge)](https://github.com/khushbuTripathi-1706/Portfolio)
 
 </div>
 
