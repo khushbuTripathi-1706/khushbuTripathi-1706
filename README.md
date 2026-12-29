@@ -134,7 +134,7 @@ actionable solutions.
 
 ### Investigation Framework
 
-![Investigation Framework](./assets/divisions/investigation-framework-motion.gif)
+![Investigation Framework](./assets/investigation-framework.gif)
 
 **Core Analytical Focus**
 
@@ -153,7 +153,7 @@ actionable solutions.
 
 > Great execution begins with a clear blueprint.
 
-![Project Management Blueprint](./assets/divisions/blueprint-studio-motion.gif)
+![Project Management Blueprint](./assets/blueprint-studio.gif)
 
 ---
 
