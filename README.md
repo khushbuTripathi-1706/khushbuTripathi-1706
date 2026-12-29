@@ -130,6 +130,30 @@ flowchart LR
 - [InspectAI — Industrial Defect Detection](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection)
 - [Professional Portfolio](https://github.com/khushbuTripathi-1706/Portfolio)
 
+
+| Project | Business Application | Technology |
+| :--- | :--- | :--- |
+| **ClaimVision AI** | Insurance Claims & Vehicle Damage Assessment | CNN, EfficientNet |
+| [InspectAI](https://github.com/khushbuTripathi-1706/InspectAI-Industrial-Defect-Detection) | Industrial Quality Management | CNN, TensorFlow, Grad-CAM |
+| [Titanic Analysis](https://github.com/khushbuTripathi-1706/titanicnm-) | Predictive Analytics | Machine Learning |
+
+
+### Flagship Innovation — ClaimVision AI
+
+An AI-powered vehicle damage assessment system designed
+to support insurance claim processing through automated
+damage classification.
+
+**Business Objectives**
+- Reduce manual vehicle inspection efforts.
+- Support faster insurance claim assessment.
+- Improve consistency in damage classification.
+- Enable data-driven insurance decisions.
+
+**Model Performance**
+- Validation Accuracy: 88.99%
+- Fine-tuning Improvement: 44.55 percentage points.
+
 ---
 
 ## ⚙️ Operational Toolkit
