@@ -19,23 +19,46 @@
 
 ---
 
+
 ## 🌐 K-VERSE | DIGITAL CITY NAVIGATION
 
 <div align="center">
 
-[![Command Center](https://img.shields.io/badge/01-COMMAND_CENTER-38BDF8?style=for-the-badge)](#-command-center)
+<img width="100%" src="./assets/navigation/city-map.svg" alt="K-VERSE Digital City Directory"/>
 
-[![Intelligence Lab](https://img.shields.io/badge/02-INTELLIGENCE_LAB-A78BFA?style=for-the-badge)](#-intelligence-lab)
+### SELECT YOUR DESTINATION
 
-[![Investigation Unit](https://img.shields.io/badge/03-INVESTIGATION_UNIT-FB923C?style=for-the-badge)](#-investigation-unit)
+<a href="#-command-center">
+  <img src="https://img.shields.io/badge/01-COMMAND_CENTER-38BDF8?style=for-the-badge&logo=target&logoColor=white"/>
+</a>
+<a href="#-intelligence-lab">
+  <img src="https://img.shields.io/badge/02-INTELLIGENCE_LAB-A78BFA?style=for-the-badge&logo=databricks&logoColor=white"/>
+</a>
 
-[![Blueprint Studio](https://img.shields.io/badge/04-BLUEPRINT_STUDIO-2563EB?style=for-the-badge)](#-blueprint-studio)
+<br/>
 
-[![Delivery District](https://img.shields.io/badge/05-DELIVERY_DISTRICT-34D399?style=for-the-badge)](#-delivery-district)
+<a href="#-investigation-unit">
+  <img src="https://img.shields.io/badge/03-INVESTIGATION_UNIT-FB923C?style=for-the-badge"/>
+</a>
+<a href="#-blueprint-studio">
+  <img src="https://img.shields.io/badge/04-BLUEPRINT_STUDIO-2563EB?style=for-the-badge"/>
+</a>
+
+<br/>
+
+<a href="#-delivery-district">
+  <img src="https://img.shields.io/badge/05-DELIVERY_DISTRICT-34D399?style=for-the-badge"/>
+</a>
+
+<br/><br/>
+
+<sub>FIVE DISTRICTS · ONE VISION · INFINITE POSSIBILITIES</sub>
 
 </div>
 
 ---
+
+
 
 ## 🖥️ Command Center
 
