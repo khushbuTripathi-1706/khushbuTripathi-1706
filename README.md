@@ -170,6 +170,27 @@ actionable solutions.
 | [Professional Portfolio](https://github.com/khushbuTripathi-1706/Portfolio) | Professional Portfolio |
 
 ---
+### Project Management Documentation Hub
+
+> ClaimVision AI — A practical demonstration of structured project management.
+
+| Management Document | Professional Focus | Access |
+| :--- | :--- | :---: |
+| Project Charter | Initiation & Scope | [View](https://github.com/khushbuTripathi-1706/ClaimVisionAI/blob/main/docs/project-charter.md) |
+| Work Breakdown Structure | Planning & Deliverables | [View](https://github.com/khushbuTripathi-1706/ClaimVisionAI/blob/main/docs/work-breakdown-structure.md) |
+| Project Schedule | Timeline & Milestones | [View](https://github.com/khushbuTripathi-1706/ClaimVisionAI/blob/main/docs/project-schedule.md) |
+| Risk Register | Risk Assessment & Mitigation | [View](https://github.com/khushbuTripathi-1706/ClaimVisionAI/blob/main/docs/risk-register.md) |
+| Stakeholder Management | Governance & RACI | [View](https://github.com/khushbuTripathi-1706/ClaimVisionAI/blob/main/docs/stakeholder-management.md) |
+| Performance Dashboard | KPI Tracking & Evaluation | [View](https://github.com/khushbuTripathi-1706/ClaimVisionAI/blob/main/docs/performance-dashboard.md) |
+| Project Closure | Evaluation & Lessons Learned | [View](https://github.com/khushbuTripathi-1706/ClaimVisionAI/blob/main/docs/project-closure.md) |
+
+<p align="center">
+  <a href="https://github.com/khushbuTripathi-1706/ClaimVisionAI/tree/main/docs">
+    <img src="https://img.shields.io/badge/Explore-Complete_Project_Documentation-2563EB?style=for-the-badge&logo=github" alt="Explore documentation"/>
+  </a>
+</p>
+
+
 
 ## Contribution Metropolis
 
